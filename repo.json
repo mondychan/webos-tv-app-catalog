@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-11-28T19:56:48Z",
+  "generatedAt": "2026-11-29T07:18:01Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -182,18 +182,18 @@
       "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
       "manifest": {
         "id": "com.lennylxx.iptv",
-        "version": "1.18.0",
+        "version": "1.19.0",
         "type": "web",
         "title": "webOS IPTV Player",
         "appDescription": "IPTV player for LG webOS with M3U, Xtream, XMLTV, and catch-up support.",
         "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
         "sourceUrl": "https://github.com/lennylxx/webos-iptv-player",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.18.0/com.lennylxx.iptv_1.18.0_all.ipk",
+        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.19.0/com.lennylxx.iptv_1.19.0_all.ipk",
         "ipkHash": {
-          "sha256": "d8e54e89cc93df6d82f7dbcb4f10b901d3b9143a1f14b5970ceb34753729532b"
+          "sha256": "1233b7a53d29757fce3323138eee5cea9048f2d7ec1178ea099e796fe4238a5b"
         },
-        "ipkSize": 827838
+        "ipkSize": 1036554
       }
     }
   ]
