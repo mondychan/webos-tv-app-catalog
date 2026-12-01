@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-01T01:54:05Z",
+  "generatedAt": "2026-12-01T09:15:34Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.0.13",
+        "version": "3.0.14",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.13/io.github.betterstremio.origin_3.0.13_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.14/io.github.betterstremio.origin_3.0.14_arm.ipk",
         "ipkHash": {
-          "sha256": "51d298b2254ceec40cbb4d4b825286be77a97f46146e30966c3bb7916eacbf13"
+          "sha256": "fe92cdb648fa6c6772b3114f8bf831868a8b1d5c49d068b00e9d00ad5dd05972"
         },
-        "ipkSize": 5575646
+        "ipkSize": 5719590
       }
     },
     {
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.17",
+        "version": "0.1.18",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-11-28/pley-lg-0.1.17.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-01/pley-lg-0.1.18.ipk",
         "ipkHash": {
-          "sha256": "86fe4cccc66c9a38ac4890c9d32c31fcbd868722aa7dddcfd20faa0b68aa4e10"
+          "sha256": "167de1a96685e835f5243d39867527f7f72e7a9d7fad7f550336b68e738f0c88"
         },
-        "ipkSize": 5756380
+        "ipkSize": 5756404
       }
     },
     {
