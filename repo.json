@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-01T09:15:34Z",
+  "generatedAt": "2026-12-02T02:11:33Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.79",
+        "version": "0.2.80",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.79/io.github.danzig666.ytnative_0.2.79_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.80/io.github.danzig666.ytnative_0.2.80_arm.ipk",
         "ipkHash": {
-          "sha256": "7df073f194eaea1f58dfcc31da4b5f33fe13a5079976ab2bc46a5892653f5255"
+          "sha256": "e73b7ac1f675490590e020007988fb249fc11d5769bc187e649d69bdc07ceefb"
         },
-        "ipkSize": 15321262
+        "ipkSize": 15332176
       }
     },
     {
