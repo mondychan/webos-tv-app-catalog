@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-03T07:04:49Z",
+  "generatedAt": "2026-12-04T08:44:54Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.81",
+        "version": "0.2.82",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.81/io.github.danzig666.ytnative_0.2.81_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.82/io.github.danzig666.ytnative_0.2.82_arm.ipk",
         "ipkHash": {
-          "sha256": "918824325e7d1a67e19e1fbe659e0ecd61b5834ea23b8392012108e70c82f6be"
+          "sha256": "6c7f69b42a20ef41e312f0bf415c8c101a8318104025cd4a1b81fc58fbe94125"
         },
-        "ipkSize": 15387762
+        "ipkSize": 15374756
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.0.14",
+        "version": "3.0.15",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.14/io.github.betterstremio.origin_3.0.14_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.15/io.github.betterstremio.origin_3.0.15_arm.ipk",
         "ipkHash": {
-          "sha256": "fe92cdb648fa6c6772b3114f8bf831868a8b1d5c49d068b00e9d00ad5dd05972"
+          "sha256": "0a83ca85dec2b9ebaf22bb98fc770bbbbc1be619b51a2a338ec107f63ea7a8eb"
         },
-        "ipkSize": 5719590
+        "ipkSize": 5732334
       }
     },
     {

@@ -50,6 +50,50 @@ def get_json(url: str, token: str | None) -> dict[str, Any]:
         return json.loads(response.read().decode("utf-8"))
 
 
+def get_latest_release_with_asset(
+    repository: str, pattern: re.Pattern[str], token: str | None
+) -> tuple[dict[str, Any], dict[str, Any], re.Match[str]]:
+    """Return the newest stable release containing exactly one matching asset.
+
+    Some upstream projects publish releases for several platforms independently.
+    GitHub's /releases/latest endpoint can therefore point at a release that has
+    no webOS package, even though a recent stable webOS package is available.
+    """
+    page = 1
+    while True:
+        releases = get_json(
+            f"https://api.github.com/repos/{repository}/releases?per_page=100&page={page}",
+            token,
+        )
+        if not isinstance(releases, list):
+            raise RuntimeError(f"{repository}: releases API returned an unexpected response")
+        if not releases:
+            break
+
+        for release in releases:
+            if release.get("draft") or release.get("prerelease"):
+                continue
+            matches = [
+                (asset, match)
+                for asset in release.get("assets", [])
+                if (match := pattern.fullmatch(str(asset.get("name", ""))))
+            ]
+            if len(matches) > 1:
+                names = [asset.get("name") for asset, _ in matches]
+                raise RuntimeError(
+                    f"{repository}: release {release.get('tag_name')} has multiple matching IPK assets: {names}"
+                )
+            if len(matches) == 1:
+                asset, match = matches[0]
+                return release, asset, match
+
+        if len(releases) < 100:
+            break
+        page += 1
+
+    raise RuntimeError(f"{repository}: no stable release contains a matching webOS IPK asset")
+
+
 def asset_sha256(asset: dict[str, Any], token: str | None) -> str:
     digest = asset.get("digest") or ""
     if isinstance(digest, str) and re.fullmatch(r"sha256:[0-9a-fA-F]{64}", digest):
@@ -69,24 +113,8 @@ def asset_sha256(asset: dict[str, Any], token: str | None) -> str:
 
 def build_package(spec: dict[str, Any], token: str | None) -> dict[str, Any]:
     repository = spec["repository"]
-    release = get_json(f"https://api.github.com/repos/{repository}/releases/latest", token)
-    if release.get("draft") or release.get("prerelease"):
-        raise RuntimeError(f"{repository}: latest endpoint returned a draft/prerelease")
-
     pattern = re.compile(spec["assetPattern"])
-    matches: list[tuple[dict[str, Any], re.Match[str]]] = []
-    for asset in release.get("assets", []):
-        match = pattern.fullmatch(str(asset.get("name", "")))
-        if match:
-            matches.append((asset, match))
-
-    if len(matches) != 1:
-        found = [a.get("name") for a, _ in matches]
-        raise RuntimeError(
-            f"{repository}: expected exactly one matching webOS IPK asset, found {len(matches)}: {found}"
-        )
-
-    asset, match = matches[0]
+    release, asset, match = get_latest_release_with_asset(repository, pattern, token)
     version = match.group("version")
     download_url = asset.get("browser_download_url")
     if not isinstance(download_url, str) or not download_url.startswith("https://"):
