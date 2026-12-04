@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-04T08:45:21Z",
+  "generatedAt": "2026-12-04T20:44:23Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.18",
+        "version": "0.1.19",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-01/pley-lg-0.1.18.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-04/pley-lg-0.1.19.ipk",
         "ipkHash": {
-          "sha256": "167de1a96685e835f5243d39867527f7f72e7a9d7fad7f550336b68e738f0c88"
+          "sha256": "3131543e8011d4e04fbf44d95c0172002cc406210c9198023fbb399b459f4e8b"
         },
-        "ipkSize": 5756404
+        "ipkSize": 5777004
       }
     },
     {
@@ -84,7 +84,7 @@
         "iconUri": "https://raw.githubusercontent.com/plxnative/plx-native/main/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/plxnative/plx-native",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/plxnative/plx-native/releases/download/v0.10.1/com.beb.plxnative_0.10.1_arm.ipk",
+        "ipkUrl": "https://github.com/plyn-tv/plyn/releases/download/v0.10.1/com.beb.plxnative_0.10.1_arm.ipk",
         "ipkHash": {
           "sha256": "759a52f4b30f432659aca69ed8eb29c6535d00731eee15463a0cfc318bc78fac"
         },
