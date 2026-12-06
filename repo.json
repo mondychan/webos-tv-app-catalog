@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-06T07:24:39Z",
+  "generatedAt": "2026-12-06T20:25:26Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.83",
+        "version": "0.2.85",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.83/io.github.danzig666.ytnative_0.2.83_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.85/io.github.danzig666.ytnative_0.2.85_arm.ipk",
         "ipkHash": {
-          "sha256": "3fd326ffa522252faaa14a2a67cabef74288b3c2f167988357e600b452d91be3"
+          "sha256": "c1cbb38b1b6e09b6b402bb411546b1643529915e7a33b47e7a062c4ebd050a0e"
         },
-        "ipkSize": 15404910
+        "ipkSize": 15485786
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.0.16",
+        "version": "3.0.18",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.16/io.github.betterstremio.origin_3.0.16_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.18/io.github.betterstremio.origin_3.0.18_arm.ipk",
         "ipkHash": {
-          "sha256": "db6d3cfbf6f8d6ee10d11b1dbe3e3dbcfcab52185866f374c633fd6156c3d8d5"
+          "sha256": "437f95d9c5e948684924782496a6aca943f96d69da9337d228ba72955a1ae4f8"
         },
-        "ipkSize": 5752948
+        "ipkSize": 5796672
       }
     },
     {
@@ -140,18 +140,18 @@
       "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "type": "native",
         "title": "YouTube RF1705",
         "appDescription": "YouTube for LG webOS with ad-blocking and SponsorBlock support.",
         "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.0.2/youtube.leanback.v4_2.0.2_arm.ipk",
+        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.0.3/youtube.leanback.v4_2.0.3_arm.ipk",
         "ipkHash": {
-          "sha256": "1a1e8a0b875747e9af5e5145bd4bb8659661b19d8a51732dbf4684980103fd2e"
+          "sha256": "06a83908dbdc5202f4bf4a3ef49d6975fe11a954a8a5066f49b7439be3dc5465"
         },
-        "ipkSize": 14759592
+        "ipkSize": 14761050
       }
     },
     {
