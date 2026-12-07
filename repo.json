@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 9
   },
-  "generatedAt": "2026-12-06T20:25:26Z",
+  "generatedAt": "2026-12-07T07:58:40Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.19",
+        "version": "0.1.20",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-04/pley-lg-0.1.19.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-06/pley-lg-0.1.20.ipk",
         "ipkHash": {
-          "sha256": "3131543e8011d4e04fbf44d95c0172002cc406210c9198023fbb399b459f4e8b"
+          "sha256": "1d8cc5f132569b4cd0a7de49b214cfecf49b4297805a129f52149635b3f4908a"
         },
-        "ipkSize": 5777004
+        "ipkSize": 5808684
       }
     },
     {
