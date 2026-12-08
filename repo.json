@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-08T08:58:40Z",
+  "generatedAt": "2026-12-08T18:12:39Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.86",
+        "version": "0.2.87",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.86/io.github.danzig666.ytnative_0.2.86_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.87/io.github.danzig666.ytnative_0.2.87_arm.ipk",
         "ipkHash": {
-          "sha256": "1b9d0239c35c9d6f0997de1e47d3c5341c368d245cee202fef4ff097477ca94f"
+          "sha256": "2ae80b640d885659a3610e23eb5510f43aac2b12ffc0f9aee0a4d128c8c26114"
         },
-        "ipkSize": 15488378
+        "ipkSize": 15495552
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.0.18",
+        "version": "3.0.19",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.18/io.github.betterstremio.origin_3.0.18_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.19/io.github.betterstremio.origin_3.0.19_arm.ipk",
         "ipkHash": {
-          "sha256": "437f95d9c5e948684924782496a6aca943f96d69da9337d228ba72955a1ae4f8"
+          "sha256": "a2d89d997df519642ad0ad68ee2f0e04dcbd9c791ee587da8ff0147187f2f02b"
         },
-        "ipkSize": 5796672
+        "ipkSize": 5805128
       }
     },
     {
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.20",
+        "version": "0.1.21",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-06/pley-lg-0.1.20.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-08/pley-lg-0.1.21.ipk",
         "ipkHash": {
-          "sha256": "1d8cc5f132569b4cd0a7de49b214cfecf49b4297805a129f52149635b3f4908a"
+          "sha256": "5be70b59674ec0ee9a971077faa55ed21f822c32533ce34ca5e8cd389a1eff8b"
         },
-        "ipkSize": 5808684
+        "ipkSize": 5858870
       }
     },
     {
@@ -140,18 +140,18 @@
       "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "2.0.3",
+        "version": "2.0.4",
         "type": "native",
         "title": "YouTube RF1705",
         "appDescription": "YouTube for LG webOS with ad-blocking and SponsorBlock support.",
         "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.0.3/youtube.leanback.v4_2.0.3_arm.ipk",
+        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.0.4/youtube.leanback.v4_2.0.4_arm.ipk",
         "ipkHash": {
-          "sha256": "06a83908dbdc5202f4bf4a3ef49d6975fe11a954a8a5066f49b7439be3dc5465"
+          "sha256": "0ad1628747c08eb7d91f09705f85e8c0351f83a0fd193deb28de50e1928ca175"
         },
-        "ipkSize": 14761050
+        "ipkSize": 14764866
       }
     },
     {
