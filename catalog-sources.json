@@ -100,6 +100,17 @@
       "assetPattern": "^com\\.lennylxx\\.iptv_(?P<version>\\d+\\.\\d+\\.\\d+)_all\\.ipk$",
       "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
       "rootRequired": false
+    },
+    {
+      "id": "app.vela.webos",
+      "title": "Vela",
+      "description": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
+      "vendor": "braedonsaunders",
+      "type": "web",
+      "repository": "braedonsaunders/vela",
+      "assetPattern": "^Vela-(?P<version>\\d+\\.\\d+\\.\\d+)-webos\\.ipk$",
+      "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
+      "rootRequired": false
     }
   ]
 }

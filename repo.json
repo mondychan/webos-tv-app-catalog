@@ -1,11 +1,11 @@
 {
   "paging": {
     "page": 1,
-    "count": 9,
+    "count": 10,
     "maxPage": 1,
-    "itemsTotal": 9
+    "itemsTotal": 10
   },
-  "generatedAt": "2026-12-08T01:55:03Z",
+  "generatedAt": "2026-12-08T08:49:27Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -194,6 +194,27 @@
           "sha256": "1233b7a53d29757fce3323138eee5cea9048f2d7ec1178ea099e796fe4238a5b"
         },
         "ipkSize": 1036554
+      }
+    },
+    {
+      "id": "app.vela.webos",
+      "title": "Vela",
+      "shortDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
+      "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
+      "manifest": {
+        "id": "app.vela.webos",
+        "version": "0.2.99",
+        "type": "web",
+        "title": "Vela",
+        "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
+        "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
+        "sourceUrl": "https://github.com/braedonsaunders/vela",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.2.99/Vela-0.2.99-webos.ipk",
+        "ipkHash": {
+          "sha256": "d08a84e1debccaa74cfd1646f27bc7d2f3e9ebbed53a682eff5c4d31a4e2f612"
+        },
+        "ipkSize": 4516484
       }
     }
   ]
