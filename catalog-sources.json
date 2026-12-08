@@ -102,7 +102,7 @@
       "rootRequired": false
     },
     {
-      "id": "app.vela.webos",
+      "id": "app.vela.tv",
       "title": "Vela",
       "description": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
       "vendor": "braedonsaunders",
