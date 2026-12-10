@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-09T20:46:31Z",
+  "generatedAt": "2026-12-10T14:23:32Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.22",
+        "version": "0.1.23",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-09/pley-lg-0.1.22.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-10/pley-lg-0.1.23.ipk",
         "ipkHash": {
-          "sha256": "ec7ab142204597ca81042044042b4653c6e2340d7a3e613fa5feacbfbb7fe90a"
+          "sha256": "9ab27b7c16cd83d752945f6d75a7db32d883122f43e20ddd9ecece12ee7de831"
         },
-        "ipkSize": 5859614
+        "ipkSize": 5878978
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.0",
+        "version": "0.3.2",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.0/Vela-0.3.0-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.2/Vela-0.3.2-webos.ipk",
         "ipkHash": {
-          "sha256": "7c0a521b65957ded227650632a0cd879099f274260e759c742b4ae20b77a4bf2"
+          "sha256": "b0d0b5cedb553698053861428c2b747dc924b2e22de31db9d06843a69db262c5"
         },
-        "ipkSize": 4514132
+        "ipkSize": 4517330
       }
     }
   ]
