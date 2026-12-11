@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-10T14:23:32Z",
+  "generatedAt": "2026-12-11T09:11:16Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.88",
+        "version": "0.2.89",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.88/io.github.danzig666.ytnative_0.2.88_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.89/io.github.danzig666.ytnative_0.2.89_arm.ipk",
         "ipkHash": {
-          "sha256": "0cd1d31414c39164cbeca14e7d150cb4339df92bafd491ba4058a5723a8d0d38"
+          "sha256": "fdc0e629a97fbca30b46df778b785ad8c69fe03dfce062ac6ed0340ba1829221"
         },
-        "ipkSize": 15517116
+        "ipkSize": 15513156
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.0.20",
+        "version": "3.1.0",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.20/io.github.betterstremio.origin_3.0.20_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_arm.ipk",
         "ipkHash": {
-          "sha256": "467f86cb91ef1e8b1748548e9022c1f0b85bcee540dc62d436a6495015917f65"
+          "sha256": "540b488f7e21360accd390e38e5ee2edf410c7cfd2adf1b961fba990b0d94b4a"
         },
-        "ipkSize": 5801602
+        "ipkSize": 5961798
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.2",
+        "version": "0.3.3",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.2/Vela-0.3.2-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.3/Vela-0.3.3-webos.ipk",
         "ipkHash": {
-          "sha256": "b0d0b5cedb553698053861428c2b747dc924b2e22de31db9d06843a69db262c5"
+          "sha256": "50a7cd9e69c46cd473ee22689f7b3d9ffdff429d5338a64422b3c743a47f5bc1"
         },
-        "ipkSize": 4517330
+        "ipkSize": 4522206
       }
     }
   ]
