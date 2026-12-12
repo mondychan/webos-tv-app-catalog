@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-11T09:11:16Z",
+  "generatedAt": "2026-12-12T05:49:18Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.89",
+        "version": "0.2.90",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.89/io.github.danzig666.ytnative_0.2.89_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.90/io.github.danzig666.ytnative_0.2.90_arm.ipk",
         "ipkHash": {
-          "sha256": "fdc0e629a97fbca30b46df778b785ad8c69fe03dfce062ac6ed0340ba1829221"
+          "sha256": "ddb3c12fc53cea7c7a870924ae9648ab27bd73e323d0fa4ea2b86b2b5b9257c4"
         },
-        "ipkSize": 15513156
+        "ipkSize": 15518132
       }
     },
     {
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.23",
+        "version": "0.1.24",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-10/pley-lg-0.1.23.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-12/pley-lg-0.1.24.ipk",
         "ipkHash": {
-          "sha256": "9ab27b7c16cd83d752945f6d75a7db32d883122f43e20ddd9ecece12ee7de831"
+          "sha256": "00c9b9392744c0e01756310ab09b41aa4ea7e0a42c8a9f4284b84d6441509a7b"
         },
-        "ipkSize": 5878978
+        "ipkSize": 5917644
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.3",
+        "version": "0.3.4",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.3/Vela-0.3.3-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.4/Vela-0.3.4-webos.ipk",
         "ipkHash": {
-          "sha256": "50a7cd9e69c46cd473ee22689f7b3d9ffdff429d5338a64422b3c743a47f5bc1"
+          "sha256": "f09d63af7840f80649afb6cadadf09f433e6d30b67e28ffb5627e7e9e6110fb2"
         },
-        "ipkSize": 4522206
+        "ipkSize": 4527630
       }
     }
   ]
