@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-12T05:49:18Z",
+  "generatedAt": "2026-12-12T22:00:33Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.90",
+        "version": "0.2.91",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.90/io.github.danzig666.ytnative_0.2.90_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.91/io.github.danzig666.ytnative_0.2.91_arm.ipk",
         "ipkHash": {
-          "sha256": "ddb3c12fc53cea7c7a870924ae9648ab27bd73e323d0fa4ea2b86b2b5b9257c4"
+          "sha256": "8335b3ac433b5101e05d4b6a9032d06dde8e266f7c5dc1a218a1cdd2cccbd11c"
         },
-        "ipkSize": 15518132
+        "ipkSize": 15541388
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.1.0",
+        "version": "3.2.1",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.2.1/io.github.betterstremio.origin_3.2.1_arm.ipk",
         "ipkHash": {
-          "sha256": "540b488f7e21360accd390e38e5ee2edf410c7cfd2adf1b961fba990b0d94b4a"
+          "sha256": "96fd212de69ff2cdbf985c7d40876989fab46c0f8836e60de920827f0e3616ad"
         },
-        "ipkSize": 5961798
+        "ipkSize": 5981780
       }
     },
     {
@@ -140,18 +140,18 @@
       "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "2.1.0",
+        "version": "2.2.0",
         "type": "native",
         "title": "YouTube RF1705",
         "appDescription": "YouTube for LG webOS with ad-blocking and SponsorBlock support.",
         "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.1.0/youtube.leanback.v4_2.1.0_arm.ipk",
+        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v2.2.0/youtube.leanback.v4_2.2.0_arm.ipk",
         "ipkHash": {
-          "sha256": "e0ffecaa9f8b7ae06355d193e447fb7b94dcc6fcda1abe685babfe2aad048445"
+          "sha256": "4623c9a313fd3cd348509ad57ce22d9b308c7ec2b3333596553eca63bdd59e49"
         },
-        "ipkSize": 14779696
+        "ipkSize": 14798722
       }
     },
     {
@@ -182,18 +182,18 @@
       "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
       "manifest": {
         "id": "com.lennylxx.iptv",
-        "version": "1.19.0",
+        "version": "1.20.0",
         "type": "web",
         "title": "webOS IPTV Player",
         "appDescription": "IPTV player for LG webOS with M3U, Xtream, XMLTV, and catch-up support.",
         "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
         "sourceUrl": "https://github.com/lennylxx/webos-iptv-player",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.19.0/com.lennylxx.iptv_1.19.0_all.ipk",
+        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.20.0/com.lennylxx.iptv_1.20.0_all.ipk",
         "ipkHash": {
-          "sha256": "1233b7a53d29757fce3323138eee5cea9048f2d7ec1178ea099e796fe4238a5b"
+          "sha256": "94df033679a31e127dc3a0911f23532a4c4e3a6015ac1b09ee1870df32393694"
         },
-        "ipkSize": 1036554
+        "ipkSize": 1165846
       }
     },
     {
