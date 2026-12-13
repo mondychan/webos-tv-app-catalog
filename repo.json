@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-12T22:00:33Z",
+  "generatedAt": "2026-12-13T13:18:58Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -212,9 +212,9 @@
         "rootRequired": false,
         "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.4/Vela-0.3.4-webos.ipk",
         "ipkHash": {
-          "sha256": "f09d63af7840f80649afb6cadadf09f433e6d30b67e28ffb5627e7e9e6110fb2"
+          "sha256": "9661788c7bba8133e0db25801636581c66e2fc308f9b246402dca964ed229050"
         },
-        "ipkSize": 4527630
+        "ipkSize": 4571322
       }
     }
   ]
