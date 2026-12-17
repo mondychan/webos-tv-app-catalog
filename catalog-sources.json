@@ -122,6 +122,17 @@
       "assetPattern": "^io\\.github\\.andreswhr\\.octane\\.twitch_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
       "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
       "rootRequired": false
+    },
+    {
+      "id": "com.github.depius.uxair",
+      "title": "UxAir",
+      "description": "AirPlay receiver for LG webOS with screen mirroring, photos, video, and audio support.",
+      "vendor": "UxAir",
+      "type": "native",
+      "repository": "depius/uxair-webos",
+      "assetPattern": "^UxAir-(?P<version>\\d+\\.\\d+\\.\\d+)-webOS3-4-Starfish\\.ipk$",
+      "iconUri": "https://raw.githubusercontent.com/depius/uxair-webos/main/packaging/largeIcon.png",
+      "rootRequired": true
     }
   ]
 }

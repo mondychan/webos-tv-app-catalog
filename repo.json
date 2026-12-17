@@ -1,11 +1,11 @@
 {
   "paging": {
     "page": 1,
-    "count": 11,
+    "count": 12,
     "maxPage": 1,
-    "itemsTotal": 11
+    "itemsTotal": 12
   },
-  "generatedAt": "2026-12-17T13:21:08Z",
+  "generatedAt": "2026-12-17T19:32:39Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.96",
+        "version": "0.2.97",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.96/io.github.danzig666.ytnative_0.2.96_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.97/io.github.danzig666.ytnative_0.2.97_arm.ipk",
         "ipkHash": {
-          "sha256": "fd4a06a2ed16c0770b9e716d1d6f80c35ed88e625eff1b40c65b1295c314fd20"
+          "sha256": "af0006a9f4d167d602ebbcf89b3e29319baeebd234a596727291a47f71f932b5"
         },
-        "ipkSize": 15674858
+        "ipkSize": 15675058
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.3",
+        "version": "3.3.4",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.3/io.github.betterstremio.origin_3.3.3_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.4/io.github.betterstremio.origin_3.3.4_arm.ipk",
         "ipkHash": {
-          "sha256": "cd128bf0aa4cbf255ab8f35bf25cc36227ee0c3a5523981dd2251741814d64f5"
+          "sha256": "14cfb2972a53c4046e779710b737b0bf9e9f13dd46d4321a119561a5036a1a55"
         },
-        "ipkSize": 6045848
+        "ipkSize": 6899882
       }
     },
     {
@@ -236,6 +236,27 @@
           "sha256": "ffa79f5349bfd9558b65811b515f75f7b77f7839bef9cb2f40bff549ad793803"
         },
         "ipkSize": 2340360
+      }
+    },
+    {
+      "id": "com.github.depius.uxair",
+      "title": "UxAir",
+      "shortDescription": "AirPlay receiver for LG webOS with screen mirroring, photos, video, and audio support.",
+      "iconUri": "https://raw.githubusercontent.com/depius/uxair-webos/main/packaging/largeIcon.png",
+      "manifest": {
+        "id": "com.github.depius.uxair",
+        "version": "1.3.0",
+        "type": "native",
+        "title": "UxAir",
+        "appDescription": "AirPlay receiver for LG webOS with screen mirroring, photos, video, and audio support.",
+        "iconUri": "https://raw.githubusercontent.com/depius/uxair-webos/main/packaging/largeIcon.png",
+        "sourceUrl": "https://github.com/depius/uxair-webos",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/depius/uxair-webos/releases/download/v1.3.0/UxAir-1.3.0-webOS3-4-Starfish.ipk",
+        "ipkHash": {
+          "sha256": "ec9e858d9e2034a4fc4954539b48f05cb1f6ec7444a0eb66feb5a46f58a20063"
+        },
+        "ipkSize": 2765810
       }
     }
   ]
