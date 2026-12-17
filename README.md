@@ -18,6 +18,7 @@ Katalog aktuálně sleduje tyto aplikace:
 | NHK World | `org.mondy.nhkworld` | [mondychan/nhk-world](https://github.com/mondychan/nhk-world) |
 | webOS IPTV Player | `com.lennylxx.iptv` | [lennylxx/webos-iptv-player](https://github.com/lennylxx/webos-iptv-player) |
 | Vela | `app.vela.webos` | [braedonsaunders/vela](https://github.com/braedonsaunders/vela) |
+| Octane for Twitch | `io.github.andreswhr.octane.twitch` | [andreswhr/octane-twitch](https://github.com/andreswhr/octane-twitch) |
 
 Všechny položky jsou vybírány jako stabilní vydání. Skript vyhledá přesně pojmenovaný webOS IPK soubor, načte jeho SHA-256 z GitHub Release API (případně jej dopočítá stažením balíčku) a vytvoří manifest, který Glasshouse umí zpracovat.
 

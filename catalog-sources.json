@@ -111,6 +111,17 @@
       "assetPattern": "^Vela-(?P<version>\\d+\\.\\d+\\.\\d+)-webos\\.ipk$",
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "rootRequired": false
+    },
+    {
+      "id": "io.github.andreswhr.octane.twitch",
+      "title": "Octane for Twitch",
+      "description": "Native ad-free Twitch client for LG webOS TVs.",
+      "vendor": "andreswhr",
+      "type": "native",
+      "repository": "andreswhr/octane-twitch",
+      "assetPattern": "^io\\.github\\.andreswhr\\.octane\\.twitch_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
+      "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
+      "rootRequired": false
     }
   ]
 }
