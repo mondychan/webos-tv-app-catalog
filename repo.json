@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 10
   },
-  "generatedAt": "2026-12-17T05:45:01Z",
+  "generatedAt": "2026-12-17T12:54:46Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.95",
+        "version": "0.2.96",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.95/io.github.danzig666.ytnative_0.2.95_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.96/io.github.danzig666.ytnative_0.2.96_arm.ipk",
         "ipkHash": {
-          "sha256": "a5b04d361b5443bed2c110f3b0a9431d29a8caee022f8259c531fce309ec3b43"
+          "sha256": "fd4a06a2ed16c0770b9e716d1d6f80c35ed88e625eff1b40c65b1295c314fd20"
         },
-        "ipkSize": 15633208
+        "ipkSize": 15674858
       }
     },
     {
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.24",
+        "version": "0.1.25",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-12/pley-lg-0.1.24.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-17/pley-lg-0.1.25.ipk",
         "ipkHash": {
-          "sha256": "00c9b9392744c0e01756310ab09b41aa4ea7e0a42c8a9f4284b84d6441509a7b"
+          "sha256": "49a90ad96b5927f6f30fcd77a7b9cf6d4122fe7a75e15ceea536f0141b878d3e"
         },
-        "ipkSize": 5917644
+        "ipkSize": 5918668
       }
     },
     {
