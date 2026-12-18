@@ -133,6 +133,17 @@
       "assetPattern": "^UxAir-(?P<version>\\d+\\.\\d+\\.\\d+)-webOS3-4-Starfish\\.ipk$",
       "iconUri": "https://raw.githubusercontent.com/depius/uxair-webos/main/packaging/largeIcon.png",
       "rootRequired": true
+    },
+    {
+      "id": "com.dasun.outplay",
+      "title": "Outplay",
+      "description": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
+      "vendor": "dasunNimantha",
+      "type": "native",
+      "repository": "dasunNimantha/outplay",
+      "assetPattern": "^com\\.dasun\\.outplay_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
+      "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
+      "rootRequired": false
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "paging": {
     "page": 1,
-    "count": 12,
+    "count": 13,
     "maxPage": 1,
-    "itemsTotal": 12
+    "itemsTotal": 13
   },
-  "generatedAt": "2026-12-18T12:35:14Z",
+  "generatedAt": "2026-12-18T21:42:55Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.4",
+        "version": "3.3.5",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.4/io.github.betterstremio.origin_3.3.4_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.5/io.github.betterstremio.origin_3.3.5_arm.ipk",
         "ipkHash": {
-          "sha256": "14cfb2972a53c4046e779710b737b0bf9e9f13dd46d4321a119561a5036a1a55"
+          "sha256": "0f658babdaab32f107e91c22169a9eddfe93513bf1b5d4100ab80397a980cb9f"
         },
-        "ipkSize": 6899882
+        "ipkSize": 6901250
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.15",
+        "version": "0.3.16",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.15/Vela-0.3.15-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.16/Vela-0.3.16-webos.ipk",
         "ipkHash": {
-          "sha256": "6b7dfb9ca3bbdba9a59417ac0847a05d37a3a71ae6a557e4c9311b5e5c9ddcc8"
+          "sha256": "221bae3f4422f3c55e3a3c4012ef8732fb7c090661a525adff1f99ddfd91852f"
         },
-        "ipkSize": 5506930
+        "ipkSize": 5513168
       }
     },
     {
@@ -257,6 +257,27 @@
           "sha256": "ec9e858d9e2034a4fc4954539b48f05cb1f6ec7444a0eb66feb5a46f58a20063"
         },
         "ipkSize": 2765810
+      }
+    },
+    {
+      "id": "com.dasun.outplay",
+      "title": "Outplay",
+      "shortDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
+      "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
+      "manifest": {
+        "id": "com.dasun.outplay",
+        "version": "0.7.3",
+        "type": "native",
+        "title": "Outplay",
+        "appDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
+        "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
+        "sourceUrl": "https://github.com/dasunNimantha/outplay",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.3/com.dasun.outplay_0.7.3_arm.ipk",
+        "ipkHash": {
+          "sha256": "482c0af5fe50f61ddf6272f4136f309aa0c47de811eecad52b1c40f39728d4a2"
+        },
+        "ipkSize": 6923562
       }
     }
   ]
