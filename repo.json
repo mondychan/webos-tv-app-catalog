@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-19T05:01:29Z",
+  "generatedAt": "2026-12-19T11:56:20Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.98",
+        "version": "0.2.99",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.98/io.github.danzig666.ytnative_0.2.98_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.99/io.github.danzig666.ytnative_0.2.99_arm.ipk",
         "ipkHash": {
-          "sha256": "04c66993f635ea31a7b11e791f0af478166071f26beb4561b65539761bf9afcb"
+          "sha256": "4a8467e698902447b040788f7aa9e589bccc46cae253936a7dc2a83f87d5d323"
         },
-        "ipkSize": 15673574
+        "ipkSize": 18880388
       }
     },
     {
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.25",
+        "version": "0.1.26",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-17/pley-lg-0.1.25.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-19/pley-lg-0.1.26.ipk",
         "ipkHash": {
-          "sha256": "49a90ad96b5927f6f30fcd77a7b9cf6d4122fe7a75e15ceea536f0141b878d3e"
+          "sha256": "0b0ba096788d72b88fcac7d1f6905a369ef73ca2dd17809b706b61a3d1b20d45"
         },
-        "ipkSize": 5918668
+        "ipkSize": 5918232
       }
     },
     {
@@ -266,18 +266,18 @@
       "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
       "manifest": {
         "id": "com.dasun.outplay",
-        "version": "0.7.4",
+        "version": "0.7.6",
         "type": "native",
         "title": "Outplay",
         "appDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
         "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
         "sourceUrl": "https://github.com/dasunNimantha/outplay",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.4/com.dasun.outplay_0.7.4_arm.ipk",
+        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.6/com.dasun.outplay_0.7.6_arm.ipk",
         "ipkHash": {
-          "sha256": "bbb8aef3931e5176575fcd1f0cd507f809ad6e47ae139d37520701d704b14416"
+          "sha256": "5cee8e672299c69f9209337f05f24f6ca8835d644bdccd1b83ecf04be00dda96"
         },
-        "ipkSize": 6923548
+        "ipkSize": 6950310
       }
     }
   ]
