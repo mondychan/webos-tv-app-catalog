@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-20T04:52:29Z",
+  "generatedAt": "2026-12-20T12:03:24Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -266,18 +266,18 @@
       "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
       "manifest": {
         "id": "com.dasun.outplay",
-        "version": "0.7.8",
+        "version": "0.8.0",
         "type": "native",
         "title": "Outplay",
         "appDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
         "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
         "sourceUrl": "https://github.com/dasunNimantha/outplay",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.8/com.dasun.outplay_0.7.8_arm.ipk",
+        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.8.0/com.dasun.outplay_0.8.0_arm.ipk",
         "ipkHash": {
-          "sha256": "9f3f33bed4b46a0ac72e9cfb6393cd6d59d3e360338b7a154734825b64eabc72"
+          "sha256": "9fd6b5e1b239b31af5f6b28ca75c986c15855989054c0228fd95cfceb8824f24"
         },
-        "ipkSize": 6780554
+        "ipkSize": 6791522
       }
     }
   ]
