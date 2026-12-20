@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-19T21:13:03Z",
+  "generatedAt": "2026-12-20T04:52:29Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.17",
+        "version": "0.3.18",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.17/Vela-0.3.17-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.18/Vela-0.3.18-webos.ipk",
         "ipkHash": {
-          "sha256": "4ff54c386506d751a77daca11f80c41b45750fb0637047b9f296dae8583380fc"
+          "sha256": "f762b2a8cbc3bb4408b3a86d9ed95cef2ea4c011a14e0028dbe041962c8a613a"
         },
-        "ipkSize": 5513958
+        "ipkSize": 5523822
       }
     },
     {
@@ -266,18 +266,18 @@
       "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
       "manifest": {
         "id": "com.dasun.outplay",
-        "version": "0.7.6",
+        "version": "0.7.8",
         "type": "native",
         "title": "Outplay",
         "appDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
         "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
         "sourceUrl": "https://github.com/dasunNimantha/outplay",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.6/com.dasun.outplay_0.7.6_arm.ipk",
+        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.7.8/com.dasun.outplay_0.7.8_arm.ipk",
         "ipkHash": {
-          "sha256": "5cee8e672299c69f9209337f05f24f6ca8835d644bdccd1b83ecf04be00dda96"
+          "sha256": "9f3f33bed4b46a0ac72e9cfb6393cd6d59d3e360338b7a154734825b64eabc72"
         },
-        "ipkSize": 6950310
+        "ipkSize": 6780554
       }
     }
   ]
