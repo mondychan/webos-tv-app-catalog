@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-21T15:00:33Z",
+  "generatedAt": "2026-12-22T00:28:36Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.9",
+        "version": "3.3.10",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.9/io.github.betterstremio.origin_3.3.9_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.10/io.github.betterstremio.origin_3.3.10_arm.ipk",
         "ipkHash": {
-          "sha256": "e2397e1de9211e8abfbdbe445823f0c7b800e6b0d52504f030b7f9dd6bc3a1eb"
+          "sha256": "d083501aa9705672ab2d1a3fcb02bf67677037a7c8e3bd7a12f342a831fe9635"
         },
-        "ipkSize": 6901794
+        "ipkSize": 6911392
       }
     },
     {
@@ -77,18 +77,18 @@
       "iconUri": "https://raw.githubusercontent.com/plxnative/plx-native/main/pkg/largeIcon.png",
       "manifest": {
         "id": "com.beb.plxnative",
-        "version": "0.10.1",
+        "version": "0.11.0",
         "type": "native",
         "title": "PlxNative",
         "appDescription": "Unofficial native Plex client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/plxnative/plx-native/main/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/plxnative/plx-native",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/plyn-tv/plyn/releases/download/v0.10.1/com.beb.plxnative_0.10.1_arm.ipk",
+        "ipkUrl": "https://github.com/plyn-tv/plyn/releases/download/v0.11.0/com.beb.plxnative_0.11.0_arm.ipk",
         "ipkHash": {
-          "sha256": "759a52f4b30f432659aca69ed8eb29c6535d00731eee15463a0cfc318bc78fac"
+          "sha256": "1e893aebd41e82f39be6d1a59c4b83b5ea2e593a9080fd8cdb39a72111bf0f01"
         },
-        "ipkSize": 21070454
+        "ipkSize": 24481346
       }
     },
     {
@@ -140,18 +140,18 @@
       "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "3.0.0",
+        "version": "3.0.1",
         "type": "native",
         "title": "YouTube RF1705",
         "appDescription": "YouTube for LG webOS with ad-blocking and SponsorBlock support.",
         "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v3.0.0/youtube.leanback.v4_3.0.0_arm.ipk",
+        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v3.0.1/youtube.leanback.v4_3.0.1_arm.ipk",
         "ipkHash": {
-          "sha256": "4162a80dcaec1d5dfe294b4e6f940163082f4124f6ebd893525f6fbc5706b481"
+          "sha256": "7e2c1cfcfdd58b65ce547db6c82798105e5f1847ca6ecdab70b93667e51ac99f"
         },
-        "ipkSize": 18487200
+        "ipkSize": 18495444
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.19",
+        "version": "0.3.21",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.19/Vela-0.3.19-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.21/Vela-0.3.21-webos.ipk",
         "ipkHash": {
-          "sha256": "95f1a7296c4dce9591497bc1f68702b2624a3ed38ed61beac7f6d5a400e47086"
+          "sha256": "0e124e31a445f511d48a067a68026f056e8c1988683daa0e3e6dd93be244fbc3"
         },
-        "ipkSize": 5524428
+        "ipkSize": 5525200
       }
     },
     {
