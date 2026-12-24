@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-24T13:44:33Z",
+  "generatedAt": "2026-12-24T22:48:12Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.12",
+        "version": "3.3.13",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.12/io.github.betterstremio.origin_3.3.12_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.13/io.github.betterstremio.origin_3.3.13_arm.ipk",
         "ipkHash": {
-          "sha256": "7e1dc416f1310474dae5be7b1d2458176f8b2e86df7fc17ac27f3c3bc69dbf66"
+          "sha256": "54af27418dd08cdf93a76f8bb94f8b4d654cfe96cfb244fe6d7ceb258da7a256"
         },
-        "ipkSize": 6995634
+        "ipkSize": 7115926
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.23",
+        "version": "0.3.24",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.23/Vela-0.3.23-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.24/Vela-0.3.24-webos.ipk",
         "ipkHash": {
-          "sha256": "dfbaec433a212fca0696f8126a53f09f154bd1825f11e50945919b8fc147c830"
+          "sha256": "cc3607b0a4a0eff0d378cb283a2d3dfbd7f55416ac5475fc3bd05e438b453d31"
         },
-        "ipkSize": 5535648
+        "ipkSize": 5535946
       }
     },
     {
