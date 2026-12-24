@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-23T22:52:22Z",
+  "generatedAt": "2026-12-24T05:57:43Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -56,18 +56,18 @@
       "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
       "manifest": {
         "id": "app.pley.tv",
-        "version": "0.1.27",
+        "version": "0.1.28",
         "type": "native",
         "title": "Pley",
         "appDescription": "Pley media player for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/pley-media-server/pley/master/apps/webos/assets/largeIcon.png",
         "sourceUrl": "https://github.com/pley-media-server/pley",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-22/pley-lg-0.1.27.ipk",
+        "ipkUrl": "https://github.com/pley-media-server/pley/releases/download/release-2026-12-23/pley-lg-0.1.28.ipk",
         "ipkHash": {
-          "sha256": "78cb9921291b2907b887070c3a0b284b147e4c1ee3c6604332fc12e965536e22"
+          "sha256": "2d07536dbddf84c08747e0dcd774b99ac5df9165e5116cee02e0f8368cfa51ba"
         },
-        "ipkSize": 6111150
+        "ipkSize": 6176800
       }
     },
     {
@@ -182,18 +182,18 @@
       "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
       "manifest": {
         "id": "com.lennylxx.iptv",
-        "version": "1.20.0",
+        "version": "1.21.0",
         "type": "web",
         "title": "webOS IPTV Player",
         "appDescription": "IPTV player for LG webOS with M3U, Xtream, XMLTV, and catch-up support.",
         "iconUri": "https://raw.githubusercontent.com/lennylxx/webos-iptv-player/main/assets/icon130.png",
         "sourceUrl": "https://github.com/lennylxx/webos-iptv-player",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.20.0/com.lennylxx.iptv_1.20.0_all.ipk",
+        "ipkUrl": "https://github.com/lennylxx/webos-iptv-player/releases/download/v1.21.0/com.lennylxx.iptv_1.21.0_all.ipk",
         "ipkHash": {
-          "sha256": "94df033679a31e127dc3a0911f23532a4c4e3a6015ac1b09ee1870df32393694"
+          "sha256": "450abcaa87a58b62e3e5eb4fc462d40eab0ecba5244fe6b445af51b595673883"
         },
-        "ipkSize": 1165846
+        "ipkSize": 1234634
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.21",
+        "version": "0.3.22",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.21/Vela-0.3.21-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.22/Vela-0.3.22-webos.ipk",
         "ipkHash": {
-          "sha256": "0e124e31a445f511d48a067a68026f056e8c1988683daa0e3e6dd93be244fbc3"
+          "sha256": "7ab1330677783dcdec850a0c3a823e902338702bae6c3299b025e9d7d7e6ebb0"
         },
-        "ipkSize": 5525200
+        "ipkSize": 5527698
       }
     },
     {
