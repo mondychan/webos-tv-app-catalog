@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-24T05:57:43Z",
+  "generatedAt": "2026-12-24T13:44:33Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.102",
+        "version": "0.2.103",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.102/io.github.danzig666.ytnative_0.2.102_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.103/io.github.danzig666.ytnative_0.2.103_arm.ipk",
         "ipkHash": {
-          "sha256": "e5bf05f0cd3b5476aa2a4cfb6f245c51904ac7054d4b20cf0cfbaa8c599b0766"
+          "sha256": "deeb7004299f60dc709c21c12cc2c0bdd77a3f92de5e936464a62bc5a354d0d1"
         },
-        "ipkSize": 18999436
+        "ipkSize": 19136220
       }
     },
     {
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.10",
+        "version": "3.3.12",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.10/io.github.betterstremio.origin_3.3.10_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.12/io.github.betterstremio.origin_3.3.12_arm.ipk",
         "ipkHash": {
-          "sha256": "d083501aa9705672ab2d1a3fcb02bf67677037a7c8e3bd7a12f342a831fe9635"
+          "sha256": "7e1dc416f1310474dae5be7b1d2458176f8b2e86df7fc17ac27f3c3bc69dbf66"
         },
-        "ipkSize": 6911392
+        "ipkSize": 6995634
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.22",
+        "version": "0.3.23",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.22/Vela-0.3.22-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.23/Vela-0.3.23-webos.ipk",
         "ipkHash": {
-          "sha256": "7ab1330677783dcdec850a0c3a823e902338702bae6c3299b025e9d7d7e6ebb0"
+          "sha256": "dfbaec433a212fca0696f8126a53f09f154bd1825f11e50945919b8fc147c830"
         },
-        "ipkSize": 5527698
+        "ipkSize": 5535648
       }
     },
     {
@@ -224,18 +224,18 @@
       "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.andreswhr.octane.twitch",
-        "version": "0.5.0",
+        "version": "0.6.0",
         "type": "native",
         "title": "Octane for Twitch",
         "appDescription": "Native ad-free Twitch client for LG webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/andreswhr/octane-twitch",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.5.0/io.github.andreswhr.octane.twitch_0.5.0_arm.ipk",
+        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.6.0/io.github.andreswhr.octane.twitch_0.6.0_arm.ipk",
         "ipkHash": {
-          "sha256": "ffa79f5349bfd9558b65811b515f75f7b77f7839bef9cb2f40bff549ad793803"
+          "sha256": "6aaf86695b583bb7368a1832b29202f3557f988dca5bcd6a21836a33fcd8812d"
         },
-        "ipkSize": 2340360
+        "ipkSize": 2365154
       }
     },
     {
