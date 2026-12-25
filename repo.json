@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-24T22:48:12Z",
+  "generatedAt": "2026-12-25T05:53:14Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.13",
+        "version": "3.3.14",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.13/io.github.betterstremio.origin_3.3.13_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.14/io.github.betterstremio.origin_3.3.14_arm.ipk",
         "ipkHash": {
-          "sha256": "54af27418dd08cdf93a76f8bb94f8b4d654cfe96cfb244fe6d7ceb258da7a256"
+          "sha256": "9b639d7f130bff40af1dec8521facd252badc9ca6141d51b0296d6f92f3ea72f"
         },
-        "ipkSize": 7115926
+        "ipkSize": 7116896
       }
     },
     {
