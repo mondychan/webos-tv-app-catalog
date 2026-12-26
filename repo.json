@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 14
   },
-  "generatedAt": "2026-12-26T15:59:19Z",
+  "generatedAt": "2026-12-26T21:43:57Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -35,18 +35,18 @@
       "iconUri": "https://betterstremio.github.io/webos/icon.png",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.15",
+        "version": "3.3.17",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio client for LG webOS.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.15/io.github.betterstremio.origin_3.3.15_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.17/io.github.betterstremio.origin_3.3.17_arm.ipk",
         "ipkHash": {
-          "sha256": "e46a4c8e0f3d01aa83832dd7a2e387aa4b2c12068556aad82fe745875a03ef57"
+          "sha256": "b178cd0ecf59b70e1db8bd09e823b1d7a79e2d2c075afb29e5c406e1c81873da"
         },
-        "ipkSize": 7142674
+        "ipkSize": 7417958
       }
     },
     {
@@ -140,18 +140,18 @@
       "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "3.0.1",
+        "version": "3.1.0",
         "type": "native",
         "title": "YouTube RF1705",
         "appDescription": "YouTube for LG webOS with ad-blocking and SponsorBlock support.",
         "iconUri": "https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v3.0.1/youtube.leanback.v4_3.0.1_arm.ipk",
+        "ipkUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v3.1.0/youtube.leanback.v4_3.1.0_arm.ipk",
         "ipkHash": {
-          "sha256": "7e2c1cfcfdd58b65ce547db6c82798105e5f1847ca6ecdab70b93667e51ac99f"
+          "sha256": "9566238f08ade7e988701fd279e2cd83b6235e5748dc91393750db1bca8af11f"
         },
-        "ipkSize": 18495444
+        "ipkSize": 18561102
       }
     },
     {
@@ -224,18 +224,18 @@
       "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.andreswhr.octane.twitch",
-        "version": "0.7.0",
+        "version": "0.7.1",
         "type": "native",
         "title": "Octane for Twitch",
         "appDescription": "Native ad-free Twitch client for LG webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/andreswhr/octane-twitch",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.7.0/io.github.andreswhr.octane.twitch_0.7.0_arm.ipk",
+        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.7.1/io.github.andreswhr.octane.twitch_0.7.1_arm.ipk",
         "ipkHash": {
-          "sha256": "b78f03d2124aabc6e13e1585e3007648e8c9cab8095035e1f96e8fc852d3e791"
+          "sha256": "70f004d93490f16ad39ed6a9c50e6b88a4eb0df2972bcca5d08ab87e7fdde76a"
         },
-        "ipkSize": 2373036
+        "ipkSize": 2377482
       }
     },
     {
