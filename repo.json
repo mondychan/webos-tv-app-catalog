@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 13
   },
-  "generatedAt": "2026-12-26T05:45:54Z",
+  "generatedAt": "2026-12-26T12:54:17Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.104",
+        "version": "0.2.105",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.104/io.github.danzig666.ytnative_0.2.104_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.105/io.github.danzig666.ytnative_0.2.105_arm.ipk",
         "ipkHash": {
-          "sha256": "4e423aa27d8efdee5afd96163e40f8f204b12687f874b529e78010f7115e0ee7"
+          "sha256": "4f8bf6e1775b31e15a899150baf98d19317b0a32872ecb18641bb05633006e76"
         },
-        "ipkSize": 19135776
+        "ipkSize": 19135740
       }
     },
     {
@@ -224,18 +224,18 @@
       "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.andreswhr.octane.twitch",
-        "version": "0.6.0",
+        "version": "0.7.0",
         "type": "native",
         "title": "Octane for Twitch",
         "appDescription": "Native ad-free Twitch client for LG webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/andreswhr/octane-twitch",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.6.0/io.github.andreswhr.octane.twitch_0.6.0_arm.ipk",
+        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.7.0/io.github.andreswhr.octane.twitch_0.7.0_arm.ipk",
         "ipkHash": {
-          "sha256": "6aaf86695b583bb7368a1832b29202f3557f988dca5bcd6a21836a33fcd8812d"
+          "sha256": "b78f03d2124aabc6e13e1585e3007648e8c9cab8095035e1f96e8fc852d3e791"
         },
-        "ipkSize": 2365154
+        "ipkSize": 2373036
       }
     },
     {
