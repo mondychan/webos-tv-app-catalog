@@ -144,6 +144,17 @@
       "assetPattern": "^com\\.dasun\\.outplay_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
       "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
       "rootRequired": false
+    },
+    {
+      "id": "org.mondy.revansh",
+      "title": "Revansh",
+      "description": "Play 37 party games on your TV with phones as controllers. Choose a Revansh server once and press Back to change it. English setup and English, Czech or Croatian games. Recommended for webOS TV 23+ with WebGL 2.",
+      "vendor": "mondychan",
+      "type": "web",
+      "repository": "mondychan/Revansh",
+      "assetPattern": "^org\\.mondy\\.revansh_(?P<version>\\d+\\.\\d+\\.\\d+)_all\\.ipk$",
+      "iconUri": "https://raw.githubusercontent.com/mondychan/Revansh/webos-tv/apps/tv-webos/app/largeIcon.png",
+      "rootRequired": false
     }
   ]
 }

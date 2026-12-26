@@ -21,6 +21,7 @@ Katalog aktuálně sleduje tyto aplikace:
 | Octane for Twitch | `io.github.andreswhr.octane.twitch` | [andreswhr/octane-twitch](https://github.com/andreswhr/octane-twitch) |
 | UxAir | `com.github.depius.uxair` | [depius/uxair-webos](https://github.com/depius/uxair-webos) |
 | Outplay | `com.dasun.outplay` | [dasunNimantha/outplay](https://github.com/dasunNimantha/outplay) |
+| Revansh | `org.mondy.revansh` | [mondychan/Revansh](https://github.com/mondychan/Revansh/tree/webos-tv/apps/tv-webos) |
 
 Všechny položky jsou vybírány jako stabilní vydání. Skript vyhledá přesně pojmenovaný webOS IPK soubor, načte jeho SHA-256 z GitHub Release API (případně jej dopočítá stažením balíčku) a vytvoří manifest, který Glasshouse umí zpracovat.
 

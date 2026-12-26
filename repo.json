@@ -1,11 +1,11 @@
 {
   "paging": {
     "page": 1,
-    "count": 13,
+    "count": 14,
     "maxPage": 1,
-    "itemsTotal": 13
+    "itemsTotal": 14
   },
-  "generatedAt": "2026-12-26T12:54:17Z",
+  "generatedAt": "2026-12-26T15:58:37Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -278,6 +278,27 @@
           "sha256": "f9ef9291394dba487b7993491ab7bc9d3bd702a0b4c7218d616c284965dce452"
         },
         "ipkSize": 9774522
+      }
+    },
+    {
+      "id": "org.mondy.revansh",
+      "title": "Revansh",
+      "shortDescription": "Play 37 party games on your TV with phones as controllers. Choose a Revansh server once and press Back to change it. English setup and English, Czech or Croatian games. Recommended for webOS TV 23+ with WebGL 2.",
+      "iconUri": "https://raw.githubusercontent.com/mondychan/Revansh/webos-tv/apps/tv-webos/app/largeIcon.png",
+      "manifest": {
+        "id": "org.mondy.revansh",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "Revansh",
+        "appDescription": "Play 37 party games on your TV with phones as controllers. Choose a Revansh server once and press Back to change it. English setup and English, Czech or Croatian games. Recommended for webOS TV 23+ with WebGL 2.",
+        "iconUri": "https://raw.githubusercontent.com/mondychan/Revansh/webos-tv/apps/tv-webos/app/largeIcon.png",
+        "sourceUrl": "https://github.com/mondychan/Revansh",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/mondychan/Revansh/releases/download/webos-v1.0.0/org.mondy.revansh_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "58be7a4dbf617723963f6563a4317677c02fd36c9f04a0d009aab5a02a9ba4e3"
+        },
+        "ipkSize": 3683502
       }
     }
   ]
