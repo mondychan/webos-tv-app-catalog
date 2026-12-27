@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 14
   },
-  "generatedAt": "2026-12-27T13:05:14Z",
+  "generatedAt": "2026-12-27T22:10:38Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -224,18 +224,18 @@
       "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.andreswhr.octane.twitch",
-        "version": "0.7.1",
+        "version": "0.8.0",
         "type": "native",
         "title": "Octane for Twitch",
         "appDescription": "Native ad-free Twitch client for LG webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/andreswhr/octane-twitch/main/crates/ot-app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/andreswhr/octane-twitch",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.7.1/io.github.andreswhr.octane.twitch_0.7.1_arm.ipk",
+        "ipkUrl": "https://github.com/andreswhr/octane-twitch/releases/download/v0.8.0/io.github.andreswhr.octane.twitch_0.8.0_arm.ipk",
         "ipkHash": {
-          "sha256": "70f004d93490f16ad39ed6a9c50e6b88a4eb0df2972bcca5d08ab87e7fdde76a"
+          "sha256": "600b06bc61e66d11f244aab11848cf93441593aa1ad91fe5ae5560eff49183cb"
         },
-        "ipkSize": 2377482
+        "ipkSize": 2391360
       }
     },
     {
