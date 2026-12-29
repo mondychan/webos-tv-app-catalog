@@ -155,6 +155,17 @@
       "assetPattern": "^org\\.mondy\\.revansh_(?P<version>\\d+\\.\\d+\\.\\d+)_all\\.ipk$",
       "iconUri": "https://raw.githubusercontent.com/mondychan/Revansh/webos-tv/apps/tv-webos/app/largeIcon.png",
       "rootRequired": false
+    },
+    {
+      "id": "com.butterpollo.nightjar",
+      "title": "Nightjar",
+      "description": "Play games from your PC: a client for Sunshine and other Moonlight hosts",
+      "vendor": "Nightjar",
+      "type": "native",
+      "repository": "RamazanKara/nightjar",
+      "assetPattern": "^com\\.butterpollo\\.nightjar_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
+      "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
+      "rootRequired": false
     }
   ]
 }
