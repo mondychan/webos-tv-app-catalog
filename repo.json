@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 15
   },
-  "generatedAt": "2026-12-30T23:34:12Z",
+  "generatedAt": "2026-12-31T06:09:21Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -77,18 +77,18 @@
       "iconUri": "https://raw.githubusercontent.com/plxnative/plx-native/main/pkg/largeIcon.png",
       "manifest": {
         "id": "com.beb.plxnative",
-        "version": "0.11.0",
+        "version": "0.11.1",
         "type": "native",
         "title": "PlxNative",
         "appDescription": "Unofficial native Plex client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/plxnative/plx-native/main/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/plxnative/plx-native",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/plyn-tv/plyn/releases/download/v0.11.0/com.beb.plxnative_0.11.0_arm.ipk",
+        "ipkUrl": "https://github.com/plyn-tv/plyn/releases/download/v0.11.1/com.beb.plxnative_0.11.1_arm.ipk",
         "ipkHash": {
-          "sha256": "1e893aebd41e82f39be6d1a59c4b83b5ea2e593a9080fd8cdb39a72111bf0f01"
+          "sha256": "52b045c7105e2418282646191d68be4c695bc59f62bd4a8b81a96ab93aba010d"
         },
-        "ipkSize": 24481346
+        "ipkSize": 24500380
       }
     },
     {
@@ -308,18 +308,18 @@
       "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
       "manifest": {
         "id": "com.butterpollo.nightjar",
-        "version": "8.2.1",
+        "version": "8.3.0",
         "type": "native",
         "title": "Nightjar",
         "appDescription": "Play games from your PC: a client for Sunshine and other Moonlight hosts",
         "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
         "sourceUrl": "https://github.com/RamazanKara/nightjar",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/com.butterpollo.nightjar_8.2.1_arm.ipk",
+        "ipkUrl": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/com.butterpollo.nightjar_8.3.0_arm.ipk",
         "ipkHash": {
-          "sha256": "939f561b0acf508fa49178752465272e37c5407200694612bc4e4832cf8af0b1"
+          "sha256": "857845138e27919558f96a181f06e6fa7dffd68ad24003b406e2f3ebb1780aea"
         },
-        "ipkSize": 25609066
+        "ipkSize": 27084396
       }
     }
   ]
