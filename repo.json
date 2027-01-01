@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 15
   },
-  "generatedAt": "2026-12-31T23:30:21Z",
+  "generatedAt": "2027-01-01T06:44:00Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -266,18 +266,18 @@
       "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
       "manifest": {
         "id": "com.dasun.outplay",
-        "version": "0.13.2",
+        "version": "0.13.4",
         "type": "native",
         "title": "Outplay",
         "appDescription": "Native media player for LG webOS TVs with support for USB, DLNA, SMB, and NFS. USB requires root on webOS 9 and later.",
         "iconUri": "https://raw.githubusercontent.com/dasunNimantha/outplay/main/webos/largeIcon-v3.png",
         "sourceUrl": "https://github.com/dasunNimantha/outplay",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.13.2/com.dasun.outplay_0.13.2_arm.ipk",
+        "ipkUrl": "https://github.com/dasunNimantha/outplay/releases/download/v0.13.4/com.dasun.outplay_0.13.4_arm.ipk",
         "ipkHash": {
-          "sha256": "e4ea44ae551af60d717005746f1de4d7f96f72e7fb3fb19eb9026f325befaa9e"
+          "sha256": "3d1f43d8167f8b3fa139cd712c24e6f4f181d2213fd0f0c02113d1436f7339da"
         },
-        "ipkSize": 9774668
+        "ipkSize": 9776368
       }
     },
     {
@@ -308,18 +308,18 @@
       "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
       "manifest": {
         "id": "com.butterpollo.nightjar",
-        "version": "8.3.0",
+        "version": "8.3.1",
         "type": "native",
         "title": "Nightjar",
         "appDescription": "Play games from your PC: a client for Sunshine and other Moonlight hosts",
         "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
         "sourceUrl": "https://github.com/RamazanKara/nightjar",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/com.butterpollo.nightjar_8.3.0_arm.ipk",
+        "ipkUrl": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/com.butterpollo.nightjar_8.3.1_arm.ipk",
         "ipkHash": {
-          "sha256": "857845138e27919558f96a181f06e6fa7dffd68ad24003b406e2f3ebb1780aea"
+          "sha256": "bfee295507f71d194cfe8ec7070ded8bf4162a754a4bf2457fb01143279b6d23"
         },
-        "ipkSize": 27084396
+        "ipkSize": 27795746
       }
     }
   ]
