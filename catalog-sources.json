@@ -166,6 +166,17 @@
       "assetPattern": "^com\\.butterpollo\\.nightjar_(?P<version>\\d+\\.\\d+\\.\\d+)_arm\\.ipk$",
       "iconUri": "https://ramazankara.github.io/nightjar/webos/icon.png",
       "rootRequired": false
+    },
+    {
+      "id": "com.github.garmirfandel.tailscale",
+      "title": "Tailscale Manager",
+      "description": "Unofficial manager for Tailscale on rooted LG TVs: status, devices, exit node, login, install and updates. Not affiliated with Tailscale Inc. Tailscale is a registered trademark of Tailscale Inc.",
+      "vendor": "GarmirFandel",
+      "type": "web",
+      "repository": "GarmirFandel/webos-tailscale-manager",
+      "assetPattern": "^com\\.github\\.garmirfandel\\.tailscale_(?P<version>\\d+\\.\\d+\\.\\d+)_all\\.ipk$",
+      "iconUri": "https://raw.githubusercontent.com/GarmirFandel/webos-tailscale-manager/main/assets/icon160.png",
+      "rootRequired": true
     }
   ]
 }

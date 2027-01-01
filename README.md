@@ -23,6 +23,7 @@ Katalog aktuálně sleduje tyto aplikace:
 | Outplay | `com.dasun.outplay` | [dasunNimantha/outplay](https://github.com/dasunNimantha/outplay) |
 | Revansh | `org.mondy.revansh` | [mondychan/Revansh](https://github.com/mondychan/Revansh/tree/webos-tv/apps/tv-webos) |
 | Nightjar | `com.butterpollo.nightjar` | [RamazanKara/nightjar](https://github.com/RamazanKara/nightjar) |
+| Tailscale Manager (vyžaduje root) | `com.github.garmirfandel.tailscale` | [GarmirFandel/webos-tailscale-manager](https://github.com/GarmirFandel/webos-tailscale-manager) |
 
 Všechny položky jsou vybírány jako stabilní vydání. Skript vyhledá přesně pojmenovaný webOS IPK soubor, načte jeho SHA-256 z GitHub Release API (případně jej dopočítá stažením balíčku) a vytvoří manifest, který Glasshouse umí zpracovat.
 
