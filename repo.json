@@ -5,7 +5,7 @@
     "maxPage": 1,
     "itemsTotal": 16
   },
-  "generatedAt": "2027-01-02T05:59:37Z",
+  "generatedAt": "2027-01-02T13:34:11Z",
   "packages": [
     {
       "id": "io.github.danzig666.ytnative",
@@ -14,18 +14,18 @@
       "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
       "manifest": {
         "id": "io.github.danzig666.ytnative",
-        "version": "0.2.111",
+        "version": "0.2.112",
         "type": "native",
         "title": "ytnative",
         "appDescription": "Native YouTube client for LG webOS.",
         "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/main/crates/app/pkg/largeIcon.png",
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.111/io.github.danzig666.ytnative_0.2.111_arm.ipk",
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.112/io.github.danzig666.ytnative_0.2.112_arm.ipk",
         "ipkHash": {
-          "sha256": "290ef9241101b8741080c1ac7ced700851de547b7b0aec17809d592e2833d175"
+          "sha256": "c50669aceca50ac4f3bb241309d6251d6a0911f7fe9a09643cf0e189c9f0603f"
         },
-        "ipkSize": 19223306
+        "ipkSize": 19258362
       }
     },
     {
@@ -203,18 +203,18 @@
       "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
       "manifest": {
         "id": "app.vela.tv",
-        "version": "0.3.33",
+        "version": "0.3.35",
         "type": "web",
         "title": "Vela",
         "appDescription": "A cinematic media client for Ether, Jellyfin, Emby, and Plex.",
         "iconUri": "https://github.com/braedonsaunders/vela/raw/main/apps/vela-webos/assets/icon.png",
         "sourceUrl": "https://github.com/braedonsaunders/vela",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.33/Vela-0.3.33-webos.ipk",
+        "ipkUrl": "https://github.com/braedonsaunders/vela/releases/download/v0.3.35/Vela-0.3.35-webos.ipk",
         "ipkHash": {
-          "sha256": "c78796e70c00031153eee2c05a8a98f2aa2e7034cc98caac75b504960efb4d3d"
+          "sha256": "e71c34454cd4366b418286359c464532f6f883435634fc9730f0226deaeed68c"
         },
-        "ipkSize": 5731984
+        "ipkSize": 5734214
       }
     },
     {
